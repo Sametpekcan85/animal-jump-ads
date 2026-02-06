@@ -1,2 +1,3 @@
 # animal-jump-ads
-app-ads.txt for Animal Jump
+
+google.com, pub-7344006191019713, DIRECT, f08c47fec0942fa0
